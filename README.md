@@ -1,152 +1,146 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,100:0ea5e9&height=220&section=header&text=Kirti%20Patil&fontSize=45&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=IT%20Student%20%7C%20Aspiring%20Data%20Analyst%20%26%20Web%20Developer&descAlignY=55&descSize=18" width="100%"/>
+# Kirti Patil
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=7DD3FC&center=true&vCenter=true&width=600&lines=Data+Analyst+in+the+making;Building+with+Power+BI+%26+SQL;Crafting+clean+web+experiences;Always+learning%2C+always+shipping" alt="Typing SVG" />
-</a>
+### IT Student · Aspiring Data Analyst & Web Developer
+
+<img src="https://img.shields.io/badge/Open%20to%20Work-1a1a1a?style=flat-square&logo=briefcase&logoColor=7dd3fc&labelColor=1a1a1a" />
+<img src="https://komarev.com/ghpvc/?username=kirti7617&style=flat-square&color=7dd3fc&label=Profile+Views" />
+<img src="https://img.shields.io/github/followers/kirti7617?style=flat-square&color=7dd3fc&labelColor=1a1a1a&label=Followers" />
 
 <br/>
 
-![Open to Work](https://img.shields.io/badge/Open%20to%20Work-7DD3FC?style=for-the-badge&logo=briefcase&logoColor=black)
-
-![Profile Views](https://komarev.com/ghpvc/?username=kirti7617&color=7dd3fc&style=for-the-badge&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/kirti7617?style=for-the-badge&color=7dd3fc&labelColor=1a1a1a)
+<a href="https://www.linkedin.com/in/kirti-patil71/"><img src="https://img.shields.io/badge/LinkedIn-1a1a1a?style=flat-square&logo=linkedin&logoColor=7dd3fc" /></a>
+<a href="mailto:patil.kirti1941@gmail.com"><img src="https://img.shields.io/badge/Email-1a1a1a?style=flat-square&logo=gmail&logoColor=7dd3fc" /></a>
+<a href="https://github.com/kirti7617/Portfolio"><img src="https://img.shields.io/badge/Portfolio-1a1a1a?style=flat-square&logo=vercel&logoColor=7dd3fc" /></a>
 
 </div>
 
----
-
-### 👤 Who I Am
-
-```typescript
-const kirti = {
-  title: "IT Student | Aspiring Data Analyst & Web Developer",
-  stack: {
-    dataAnalytics: ["Power BI", "Power Query", "DAX", "SQL", "MySQL", "Excel"],
-    webDev: ["HTML", "CSS", "JavaScript"],
-    tools: ["Git", "GitHub"]
-  },
-  launchedProjects: ["A-Visual-CV", "Space-Dodge-Game", "Face-Detection"],
-  status: "Turning data into decisions, one dashboard at a time 📊",
-  openTo: ["Data Analyst roles", "Web Developer roles", "Collaboration"]
-};
-```
-
----
-
-### 🚀 Featured Projects
-
-#### 📄 A-Visual-CV
-An interactive, visually-driven resume built to showcase skills and experience in a more engaging format than a traditional PDF.
-
-<a href="https://github.com/kirti7617/A-Visual-CV">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=kirti7617&repo=A-Visual-CV&theme=nord&border_color=7dd3fc&title_color=7dd3fc" />
-</a>
-
-| Layer | Technology |
-|---|---|
-| Structure | HTML |
-| Styling | CSS |
-| Interactivity | JavaScript |
-
-🔗 [Code](https://github.com/kirti7617/A-Visual-CV)
-
----
-
-#### 🕹️ Space-Dodge-Game
-A browser-based arcade game where players dodge incoming obstacles in space, built to practice game logic, collision detection, and DOM manipulation.
-
-<a href="https://github.com/kirti7617/Space-Dodge-Game">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=kirti7617&repo=Space-Dodge-Game&theme=nord&border_color=7dd3fc&title_color=7dd3fc" />
-</a>
-
-| Layer | Technology |
-|---|---|
-| Structure | HTML |
-| Styling | CSS |
-| Game Logic | JavaScript |
-
-🔗 [Code](https://github.com/kirti7617/Space-Dodge-Game)
-
----
-
-#### 🙂 Face-Detection
-A face detection project that identifies and tracks faces in images/video, exploring the fundamentals of computer vision.
-
-<a href="https://github.com/kirti7617/Face-Detection">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=kirti7617&repo=Face-Detection&theme=nord&border_color=7dd3fc&title_color=7dd3fc" />
-</a>
-
-| Layer | Technology |
-|---|---|
-| Core Logic | JavaScript |
-| Interface | HTML / CSS |
-
-🔗 [Code](https://github.com/kirti7617/Face-Detection)
-
----
-
-### 🛠️ Tech Stack
-
-**Languages & Query**
 <br/>
-<img src="https://skillicons.dev/icons?i=js,mysql" />
 
-**Frontend**
-<br/>
-<img src="https://skillicons.dev/icons?i=html,css,js" />
+## About
 
-**Dev Tools**
+I'm an Information Technology student working across two disciplines — **data analytics** and **web development**. I build dashboards that turn raw data into decisions, and I build interfaces that turn ideas into usable products.
+
+| | |
+|---|---|
+| 🎓 **Role** | IT Student · Aspiring Data Analyst & Web Developer |
+| 📊 **Focus** | Power BI, DAX, SQL, and front-end development |
+| 🌱 **Currently** | Building projects, sharpening data storytelling and web fundamentals |
+| 💼 **Status** | Open to Data Analyst and Web Developer opportunities |
+
 <br/>
-<img src="https://skillicons.dev/icons?i=git,github" />
+
+## Skills
+
+<table>
+<tr>
+<td valign="top" width="50%">
 
 **Data & Analytics**
 <br/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/Power_Query-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
-<img src="https://img.shields.io/badge/DAX-7DD3FC?style=for-the-badge&logo=microsoft&logoColor=black" />
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
+<img src="https://img.shields.io/badge/Power_BI-1a1a1a?style=flat-square&logo=powerbi&logoColor=F2C811" />
+<img src="https://img.shields.io/badge/Power_Query-1a1a1a?style=flat-square&logo=microsoftexcel&logoColor=217346" />
+<img src="https://img.shields.io/badge/DAX-1a1a1a?style=flat-square&logo=microsoft&logoColor=7dd3fc" />
+<img src="https://img.shields.io/badge/SQL-1a1a1a?style=flat-square&logo=mysql&logoColor=4479A1" />
+<img src="https://img.shields.io/badge/MySQL-1a1a1a?style=flat-square&logo=mysql&logoColor=4479A1" />
+<img src="https://img.shields.io/badge/Excel-1a1a1a?style=flat-square&logo=microsoftexcel&logoColor=217346" />
 
----
+</td>
+<td valign="top" width="50%">
 
-### 📊 GitHub Stats
+**Web Development**
+<br/>
+<img src="https://img.shields.io/badge/HTML5-1a1a1a?style=flat-square&logo=html5&logoColor=E34F26" />
+<img src="https://img.shields.io/badge/CSS3-1a1a1a?style=flat-square&logo=css3&logoColor=1572B6" />
+<img src="https://img.shields.io/badge/JavaScript-1a1a1a?style=flat-square&logo=javascript&logoColor=F7DF1E" />
 
-<div align="center">
+</td>
+</tr>
+<tr>
+<td valign="top" width="50%">
 
-<img src="https://github-readme-stats.vercel.app/api?username=kirti7617&show_icons=true&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=c9d1d9" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kirti7617&layout=compact&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=c9d1d9" width="48%" />
+**Tools**
+<br/>
+<img src="https://img.shields.io/badge/Git-1a1a1a?style=flat-square&logo=git&logoColor=F05032" />
+<img src="https://img.shields.io/badge/GitHub-1a1a1a?style=flat-square&logo=github&logoColor=ffffff" />
+
+</td>
+<td valign="top" width="50%">
+
+</td>
+</tr>
+</table>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=kirti7617&theme=nord&border=7dd3fc&ring=7dd3fc&fire=7dd3fc" width="70%" />
+## Featured Projects
 
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**[A-Visual-CV](https://github.com/kirti7617/A-Visual-CV)**
+<br/>
+An interactive, visually-driven resume built to present skills and experience in a more engaging format than a static PDF.
 <br/><br/>
+`HTML` `CSS` `JavaScript`
 
-<img src="https://github-profile-trophy.vercel.app/?username=kirti7617&theme=nord&no-frame=true&no-bg=true&row=1&column=7" width="90%" />
+</td>
+<td width="33%" valign="top">
 
+**[Space-Dodge-Game](https://github.com/kirti7617/Space-Dodge-Game)**
+<br/>
+A browser-based arcade game with obstacle-dodging mechanics, built to practice collision detection and DOM manipulation.
 <br/><br/>
+`HTML` `CSS` `JavaScript`
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kirti7617&theme=react-dark&color=7dd3fc&line=7dd3fc&point=ffffff&area=true&hide_border=true" width="90%" />
+</td>
+<td width="33%" valign="top">
 
-</div>
+**[Face-Detection](https://github.com/kirti7617/Face-Detection)**
+<br/>
+A computer vision project that identifies and tracks faces in images and video streams.
+<br/><br/>
+`JavaScript` `HTML` `CSS`
 
----
+</td>
+</tr>
+</table>
 
-### 🔗 Connect With Me
+<br/>
+
+## GitHub Stats
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/kirti-patil71/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:patil.kirti1941@gmail.com">
-  <img src="https://img.shields.io/badge/Email-7DD3FC?style=for-the-badge&logo=gmail&logoColor=black" />
-</a>
-<a href="https://github.com/kirti7617/Portfolio">
-  <img src="https://img.shields.io/badge/Portfolio-1a1a1a?style=for-the-badge&logo=vercel&logoColor=7dd3fc" />
-</a>
+<img src="https://github-readme-stats.vercel.app/api?username=kirti7617&show_icons=true&theme=default&hide_border=true&bg_color=ffffff&title_color=0ea5e9&icon_color=0ea5e9&text_color=333333" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kirti7617&layout=compact&hide_border=true&bg_color=ffffff&title_color=0ea5e9&text_color=333333" width="40%" />
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=kirti7617&hide_border=true&background=ffffff&ring=0ea5e9&fire=0ea5e9&currStreakLabel=0ea5e9" width="70%" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,100:0ea5e9&height=120&section=footer" width="100%"/>
+<br/>
+
+## Contribution Activity
+
+<div align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kirti7617&theme=minimal&hide_border=true&color=0ea5e9&line=0ea5e9&point=1a1a1a&area=true" width="95%" />
+</div>
+
+<br/>
+
+---
+
+<div align="center">
+
+**Let's connect** — always open to conversations about data, web development, and opportunities to collaborate.
+
+<a href="https://www.linkedin.com/in/kirti-patil71/"><img src="https://img.shields.io/badge/LinkedIn-1a1a1a?style=flat-square&logo=linkedin&logoColor=7dd3fc" /></a>
+<a href="mailto:patil.kirti1941@gmail.com"><img src="https://img.shields.io/badge/Email-1a1a1a?style=flat-square&logo=gmail&logoColor=7dd3fc" /></a>
+<a href="https://github.com/kirti7617/Portfolio"><img src="https://img.shields.io/badge/Portfolio-1a1a1a?style=flat-square&logo=vercel&logoColor=7dd3fc" /></a>
+
+</div>
